@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lamar | ابتكر أسلوبك التقني</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+    <link rel="stylesheet" href="" />
+    <!-- AOS Library CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<!-- AOS Library CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+
+
+  </head>
+
+
+<!-- Order Modal (ضعه قبل </body>) -->
+<div id="orderModal" class="modal" aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" aria-label="Close">&times;</button>
+
+    <div class="modal-grid">
+      <div class="modal-image">
+        <img id="modalImage" src="assets/images/laptops" alt="product image">
+      </div>
+
+      <div class="modal-content">
+        <h3 id="modalTitle">Product name</h3>
+        <p id="modalSpecs" class="specs">Product specs</p>
+        <p id="modalPrice" class="price">$0</p>
+
+        <form id="orderForm">
+          <!-- hidden product fields -->
+          <input type="hidden" name="product_title" id="inputProductTitle">
+          <input type="hidden" name="product_price" id="inputProductPrice">
+          <input type="hidden" name="product_specs" id="inputProductSpecs">
+
+          <label>الاسم الكامل
+            <input type="text" name="name" id="orderName" required>
+          </label>
+
+          <label>رقم الهاتف
+            <input type="tel" name="phone" id="orderPhone" required>
+          </label>
+
+          <label>البريد الإلكتروني
+            <input type="email" name="email" id="orderEmail">
+          </label>
+
+          <label>العنوان
+            <input type="text" name="address" id="orderAddress">
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">إرسال الطلب</button>
+            <button type="button" class="btn-cancel modal-close"></button>
+          </div>
+
+          <p id="orderMessage" class="order-message" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <body>
+    <!-- ===================== الهيدر ===================== -->
+    <header class="main-header">
+      <div class="logo">
+        <img src="assets/images/logo.png" alt="Lamar Logo" />
+        <h1>Lamar</h1>
+      </div>
+      <nav class="navbar">
+        <a href="#laptops">لابتوبات</a>
+        <a href="#phones">جوالات</a>
+        <a href="#accessories">إكسسوارات</a>
+        <a href="#playstation">الحقائب</a>
+    <a href="https://wa.me/972592375722" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
+</nav>
+    </header>
+
+    <!-- ===================== البانر ===================== -->
+    <section class="hero">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h2>ابتكر أسلوبك التقني مع <span>Lamar</span></h2>
+            <p>وجهتك الأولى للأجهزة الأصلية بأفضل الأسعار.</p>
+            <a href="#laptops" class="btn">تصفح المتجر</a>
+          </div>
+          <div class="hero-logo">
+            <img src="assets/images/logo.png" alt="Lamar Logo" />
+          </div>
+        </div>
+      </section>
+      
+
+
+
+    
+<!-- ===================== قسم اللابتوبات ===================== -->
+<section id="laptops" class="showcase-section white-bg">
+  <div class="showcase-content">
+    <div class="showcase-text" data-aos="fade-up" data-aos-delay="100">
+      <h2>لابتوبات وكمبيوترات</h2>
+      <p>تصفح أحدث أجهزة اللابتوب من أفضل الماركات العالمية بأداء قوي وتصميم أنيق.</p>
+      <a href="pages/laptops.html" class="btn-view" data-aos="fade-up" data-aos-delay="200">عرض المزيد</a>
+    </div>
+    <div class="showcase-image" data-aos="fade-up" data-aos-delay="300">
+      <img src="assets/images/view (2).jpeg" alt="Laptop Showcase">
+    </div>
+  </div>
+
+  
+</section>
+
+
+
+
+<!-- ===================== قسم الهواتف ===================== -->
+<section id="phones" class="showcase-section red-bg">
+  <div class="showcase-content reverse">
+    <div class="showcase-text" data-aos="fade-up" data-aos-delay="100">
+      <h2>الهواتف الذكية</h2>
+      <p>اكتشف أحدث الهواتف الذكية بأحدث التقنيات والتصميمات المبتكرة.</p>
+      <a href="pages/phones.html" class="btn-view" data-aos="fade-up" data-aos-delay="200">عرض المزيد</a>
+    </div>
+    <div class="showcase-image circle-bg" data-aos="fade-up" data-aos-delay="300">
+      <img src="assets/images/HD_iPhone_14_Plus_On_Hand_PNG-removebg-preview.png" alt="Phone Showcase">
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===================== قسم الحقائب ===================== -->
+<section id="bags" class="showcase-section white-bg">
+  <div class="showcase-content">
+    <div class="showcase-text" data-aos="fade-up" data-aos-delay="100">
+      <h2>الحقائب</h2>
+      <p>خيارات أنيقة لحماية أجهزتك والتنقل بسهولة في كل مكان.</p>
+      <a href="pages/playstation.html" class="btn-view" data-aos="fade-up" data-aos-delay="200">عرض المزيد</a>
+    </div>
+    <div class="showcase-image circle-bg" data-aos="fade-up" data-aos-delay="300">
+      <img src="assets/images/bagss-removebg-preview (2).png" alt="Phone Showcase">
+    </div>
+  </div>
+</section>
+
+<!-- ===================== قسم الإكسسوارات ===================== -->
+<section id="accessories" class="showcase-section red-bg">
+  <div class="showcase-content reverse">
+    <div class="showcase-text" data-aos="fade-up" data-aos-delay="100">
+      <h2>إكسسوارات Lamar</h2>
+      <p>إكسسوارات تضيف لمسة احترافية إلى أجهزتك — سماعات، كيبوردات، وأكثر.</p>
+      <a href="pages/accessories.html" class="btn-view" data-aos="fade-up" data-aos-delay="200">عرض المزيد</a>
+    </div>
+    <div class="showcase-image circle-bg" data-aos="zoom-in" data-aos-delay="300">
+      <img src="assets/images/YUNZII_AL66_Wirelesdfsacpreview.png" alt="Accessory Showcase">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- ===================== الفوتر ===================== -->
+    <footer id="contact">
+      <div class="socials">
+        <a href="https://www.facebook.com/LamarPS/photos?locale=ar_AR" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://wa.me/972592375722" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+      </div>
+      <p>© 2025 Lamar Store. All Rights Reserved.</p>
+    </footer>
+
+<!-- AOS Library JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800, // مدة الحركة بالمللي ثانية
+    once: true,    // تظهر مرة واحدة فقط عند أول وصول
+    offset: 100,   // يبدأ التأثير قبل الوصول بقليل
+  });
+</script>
+
+    
+
+  </body>
+</html>
